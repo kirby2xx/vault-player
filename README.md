@@ -4,7 +4,7 @@ A Windows music player for the JuiceVault archive.
 
 ## Download
 
-**[Download Vault Player 1.19.0](https://github.com/kirby2xx/vault-player/raw/main/download/Vault-Player-Setup.exe)**
+**[Download Vault Player 1.20.0](https://github.com/kirby2xx/vault-player/raw/main/download/Vault-Player-Setup.exe)**
 
 Open the file to install it. Windows may warn you because the app isn't signed: click **More info**, then **Run anyway**. After that, the app keeps itself up to date.
 
